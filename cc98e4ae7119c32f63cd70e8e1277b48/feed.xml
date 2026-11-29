@@ -6,7 +6,7 @@
     <atom:link href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天早上根据《泰晤士报》中文晨报生成的普通话新闻播客，仅供个人收听。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 09:21:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:45:27 +0000</lastBuildDate>
     <itunes:author>Jeremy Woo</itunes:author>
     <itunes:owner><itunes:name>Jeremy Woo</itunes:name></itunes:owner>
     <itunes:image href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/cover.jpg"/>
@@ -17,13 +17,13 @@
     <googleplay:block>yes</googleplay:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>2026年11月28日 泰晤士报要闻</title>
-      <description>2026年11月28日普通话新闻播客，根据当天《泰晤士报》要闻整理。今日要闻：。</description>
-      <itunes:summary>2026年11月28日普通话新闻播客，根据当天《泰晤士报》要闻整理。今日要闻：。</itunes:summary>
-      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-11-28.mp3" length="12500647" type="audio/mpeg"/>
-      <guid isPermaLink="false">daily-news-podcast-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 06:30:00 +0000</pubDate>
-      <itunes:duration>00:17:22</itunes:duration>
+      <title>2026年11月29日 泰晤士报要闻</title>
+      <description>本期精选基于11月29日《星期日泰晤士报》电子版、《金融时报》网站及英国政府、国家统计局、欧盟理事会和中央社等来源，原创解读BBC筹资提议、NHS用药复核与重组、俄冻结资产、BT人工智能员工咨询、移民统计和台湾计票结果，另有教育、文化、旅行与体育短讯。区分提案与决定，不代表全刊覆盖。AI合成普通话播报。</description>
+      <itunes:summary>本期精选基于11月29日《星期日泰晤士报》电子版、《金融时报》网站及英国政府、国家统计局、欧盟理事会和中央社等来源，原创解读BBC筹资提议、NHS用药复核与重组、俄冻结资产、BT人工智能员工咨询、移民统计和台湾计票结果，另有教育、文化、旅行与体育短讯。区分提案与决定，不代表全刊覆盖。AI合成普通话播报。</itunes:summary>
+      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-11-29.mp3" length="27998758" type="audio/mpeg" />
+      <guid isPermaLink="false">daily-news-podcast-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 07:45:27 +0000</pubDate>
+      <itunes:duration>00:29:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
