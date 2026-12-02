@@ -6,7 +6,7 @@
     <atom:link href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天早上根据《泰晤士报》中文晨报生成的普通话新闻播客，仅供个人收听。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:18:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:15:45 +0000</lastBuildDate>
     <itunes:author>Jeremy Woo</itunes:author>
     <itunes:owner><itunes:name>Jeremy Woo</itunes:name></itunes:owner>
     <itunes:image href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/cover.jpg"/>
@@ -17,13 +17,13 @@
     <googleplay:block>yes</googleplay:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>2026年12月1日 泰晤士报要闻</title>
-      <description>英国公共部门加薪建议、英格兰课程改革与NHS急诊筛查；伦敦使馆调查、乌克兰与加沙、金正恩访华、杜特尔特开庭及韩国出口纪录。来源包括12月1日《泰晤士报》、FT网站公开信息、英国及相关官方资料、美联社、路透社、中央社、GMA、国际刑事法院和韩联社。AI合成普通话播报。</description>
-      <itunes:summary>英国公共部门加薪建议、英格兰课程改革与NHS急诊筛查；伦敦使馆调查、乌克兰与加沙、金正恩访华、杜特尔特开庭及韩国出口纪录。来源包括12月1日《泰晤士报》、FT网站公开信息、英国及相关官方资料、美联社、路透社、中央社、GMA、国际刑事法院和韩联社。AI合成普通话播报。</itunes:summary>
-      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-01.mp3" length="28800821" type="audio/mpeg" />
-      <guid isPermaLink="false">daily-news-podcast-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 04:18:07 +0000</pubDate>
-      <itunes:duration>00:30:00</itunes:duration>
+      <title>2026年12月2日 泰晤士报要闻</title>
+      <description>巴菲特去世与伯克希尔交接、英国制造业与楼市、英中与英俄外交交涉、英格兰流感及医护永居、中朝会谈、黎巴嫩与海湾航运。本期依据公开报道、政府文件和企业原始公告整理，非《泰晤士报》当日电子版逐篇导读。AI合成普通话播报。</description>
+      <itunes:summary>巴菲特去世与伯克希尔交接、英国制造业与楼市、英中与英俄外交交涉、英格兰流感及医护永居、中朝会谈、黎巴嫩与海湾航运。本期依据公开报道、政府文件和企业原始公告整理，非《泰晤士报》当日电子版逐篇导读。AI合成普通话播报。</itunes:summary>
+      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-02.mp3" length="27318320" type="audio/mpeg" />
+      <guid isPermaLink="false">daily-news-podcast-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 04:15:45 +0000</pubDate>
+      <itunes:duration>00:28:27</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
