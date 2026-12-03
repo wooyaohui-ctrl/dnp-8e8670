@@ -6,7 +6,7 @@
     <atom:link href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天早上根据《泰晤士报》中文晨报生成的普通话新闻播客，仅供个人收听。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:38:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:20:48 +0000</lastBuildDate>
     <itunes:author>Jeremy Woo</itunes:author>
     <itunes:owner><itunes:name>Jeremy Woo</itunes:name></itunes:owner>
     <itunes:image href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/cover.jpg"/>
@@ -17,13 +17,13 @@
     <googleplay:block>yes</googleplay:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>2026年12月2日 泰晤士报要闻</title>
-      <description>更新版：结合今日两批《泰晤士报》正文阅读与早间已核对的国际经济线索，涵盖外科医生工时、髋关节手术数据、公共部门薪酬、教育与住房、泰晤士水务、乌克兰与北约、中朝关系及芯片争议，并有评论、文化和体育。未读完全刊，不是逐页回顾。AI合成普通话播报。</description>
-      <itunes:summary>更新版：结合今日两批《泰晤士报》正文阅读与早间已核对的国际经济线索，涵盖外科医生工时、髋关节手术数据、公共部门薪酬、教育与住房、泰晤士水务、乌克兰与北约、中朝关系及芯片争议，并有评论、文化和体育。未读完全刊，不是逐页回顾。AI合成普通话播报。</itunes:summary>
-      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-02-update-1.mp3" length="28058108" type="audio/mpeg" />
-      <guid isPermaLink="false">daily-news-podcast-2026-12-02-update-1</guid>
-      <pubDate>Wed, 02 Dec 2026 08:38:04 +0000</pubDate>
-      <itunes:duration>00:29:14</itunes:duration>
+      <title>2026年12月3日 泰晤士报要闻</title>
+      <description>英格兰冠脉影像风险分析与肝病治疗推荐、医疗系统效率、学校支持及大学财务、青年就业、电视牌照与能源政策、基础设施、乌克兰与黎巴嫩、中国相关交涉，以及养老金整合和伯克希尔投资传承。依据今日《泰晤士报》已读电子版、FT公开列表与导语及独立新闻来源整理，非逐篇朗读。AI合成普通话播报。</description>
+      <itunes:summary>英格兰冠脉影像风险分析与肝病治疗推荐、医疗系统效率、学校支持及大学财务、青年就业、电视牌照与能源政策、基础设施、乌克兰与黎巴嫩、中国相关交涉，以及养老金整合和伯克希尔投资传承。依据今日《泰晤士报》已读电子版、FT公开列表与导语及独立新闻来源整理，非逐篇朗读。AI合成普通话播报。</itunes:summary>
+      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-03.mp3" length="28800821" type="audio/mpeg" />
+      <guid isPermaLink="false">daily-news-podcast-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 04:20:48 +0000</pubDate>
+      <itunes:duration>00:30:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
