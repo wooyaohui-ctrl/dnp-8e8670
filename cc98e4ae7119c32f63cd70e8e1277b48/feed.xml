@@ -6,7 +6,7 @@
     <atom:link href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天早上根据《泰晤士报》中文晨报生成的普通话新闻播客，仅供个人收听。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:16:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:12:16 +0000</lastBuildDate>
     <itunes:author>Jeremy Woo</itunes:author>
     <itunes:owner><itunes:name>Jeremy Woo</itunes:name></itunes:owner>
     <itunes:image href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/cover.jpg"/>
@@ -17,13 +17,13 @@
     <googleplay:block>yes</googleplay:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>2026年12月4日 泰晤士报要闻</title>
-      <description>英格兰NHS冬季压力与疫苗调查、英国能源表决、苏格兰预算、BBC经费、永居背景、乌克兰与加沙、中朝关系、亚洲市场及抗量子加密迁移。依据今日《泰晤士报》已读报道、FT公开列表与导语及独立来源整理。原生正常普通话播报，AI合成语音。</description>
-      <itunes:summary>英格兰NHS冬季压力与疫苗调查、英国能源表决、苏格兰预算、BBC经费、永居背景、乌克兰与加沙、中朝关系、亚洲市场及抗量子加密迁移。依据今日《泰晤士报》已读报道、FT公开列表与导语及独立来源整理。原生正常普通话播报，AI合成语音。</itunes:summary>
-      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-04.mp3" length="11117804" type="audio/mpeg" />
-      <guid isPermaLink="false">daily-news-podcast-2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 04:16:54 +0000</pubDate>
-      <itunes:duration>00:11:35</itunes:duration>
+      <title>2026年12月5日 泰晤士报要闻</title>
+      <description>英国永居改革、阿伯丁手术安全调查、BBC筹资与英国电网、乌克兰和中东外交，以及东亚和科技市场动态。依据官方文件、《泰晤士报》《金融时报》网站、通讯社与当地媒体整理。原生正常普通话播报，AI合成语音。</description>
+      <itunes:summary>英国永居改革、阿伯丁手术安全调查、BBC筹资与英国电网、乌克兰和中东外交，以及东亚和科技市场动态。依据官方文件、《泰晤士报》《金融时报》网站、通讯社与当地媒体整理。原生正常普通话播报，AI合成语音。</itunes:summary>
+      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-05.mp3" length="19241677" type="audio/mpeg" />
+      <guid isPermaLink="false">daily-news-podcast-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 04:12:16 +0000</pubDate>
+      <itunes:duration>00:20:03</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
