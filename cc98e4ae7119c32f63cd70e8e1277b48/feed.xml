@@ -6,7 +6,7 @@
     <atom:link href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天早上根据《泰晤士报》中文晨报生成的普通话新闻播客，仅供个人收听。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:12:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:13:26 +0000</lastBuildDate>
     <itunes:author>Jeremy Woo</itunes:author>
     <itunes:owner><itunes:name>Jeremy Woo</itunes:name></itunes:owner>
     <itunes:image href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/cover.jpg"/>
@@ -17,13 +17,13 @@
     <googleplay:block>yes</googleplay:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>2026年12月5日 泰晤士报要闻</title>
-      <description>英国永居改革、阿伯丁手术安全调查、BBC筹资与英国电网、乌克兰和中东外交，以及东亚和科技市场动态。依据官方文件、《泰晤士报》《金融时报》网站、通讯社与当地媒体整理。原生正常普通话播报，AI合成语音。</description>
-      <itunes:summary>英国永居改革、阿伯丁手术安全调查、BBC筹资与英国电网、乌克兰和中东外交，以及东亚和科技市场动态。依据官方文件、《泰晤士报》《金融时报》网站、通讯社与当地媒体整理。原生正常普通话播报，AI合成语音。</itunes:summary>
-      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-05.mp3" length="19241677" type="audio/mpeg" />
-      <guid isPermaLink="false">daily-news-podcast-2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 04:12:16 +0000</pubDate>
-      <itunes:duration>00:20:03</itunes:duration>
+      <title>2026年12月6日 泰晤士报要闻</title>
+      <description>英国心外科与公共服务、BBC牌照费、永居与利率、乌克兰援助和中东外交、中国与亚洲动态。依据《星期日泰晤士报》、FT网站、通讯社和相关官方资料整理。原生正常普通话播报，AI合成语音。</description>
+      <itunes:summary>英国心外科与公共服务、BBC牌照费、永居与利率、乌克兰援助和中东外交、中国与亚洲动态。依据《星期日泰晤士报》、FT网站、通讯社和相关官方资料整理。原生正常普通话播报，AI合成语音。</itunes:summary>
+      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-06.mp3" length="21147570" type="audio/mpeg" />
+      <guid isPermaLink="false">daily-news-podcast-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 04:13:26 +0000</pubDate>
+      <itunes:duration>00:22:02</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
