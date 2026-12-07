@@ -6,7 +6,7 @@
     <atom:link href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天早上根据《泰晤士报》中文晨报生成的普通话新闻播客，仅供个人收听。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:13:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:15:56 +0000</lastBuildDate>
     <itunes:author>Jeremy Woo</itunes:author>
     <itunes:owner><itunes:name>Jeremy Woo</itunes:name></itunes:owner>
     <itunes:image href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/cover.jpg"/>
@@ -17,13 +17,13 @@
     <googleplay:block>yes</googleplay:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>2026年12月6日 泰晤士报要闻</title>
-      <description>英国心外科与公共服务、BBC牌照费、永居与利率、乌克兰援助和中东外交、中国与亚洲动态。依据《星期日泰晤士报》、FT网站、通讯社和相关官方资料整理。原生正常普通话播报，AI合成语音。</description>
-      <itunes:summary>英国心外科与公共服务、BBC牌照费、永居与利率、乌克兰援助和中东外交、中国与亚洲动态。依据《星期日泰晤士报》、FT网站、通讯社和相关官方资料整理。原生正常普通话播报，AI合成语音。</itunes:summary>
-      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-06.mp3" length="21147570" type="audio/mpeg" />
-      <guid isPermaLink="false">daily-news-podcast-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 04:13:26 +0000</pubDate>
-      <itunes:duration>00:22:02</itunes:duration>
+      <title>2026年12月7日 泰晤士报要闻</title>
+      <description>英格兰走廊护理、英欧合作法案与BBC牌照费；乌克兰和以色列、亚洲供应链与南海，以及延长美股交易时段。依据DHSC/NHS England、英国议会、AP、Reuters、FT、The Times、CNA、RTHK、ABS-CBN/GMA、ONS和美联储资料整理。原生正常普通话播报，AI合成语音。</description>
+      <itunes:summary>英格兰走廊护理、英欧合作法案与BBC牌照费；乌克兰和以色列、亚洲供应链与南海，以及延长美股交易时段。依据DHSC/NHS England、英国议会、AP、Reuters、FT、The Times、CNA、RTHK、ABS-CBN/GMA、ONS和美联储资料整理。原生正常普通话播报，AI合成语音。</itunes:summary>
+      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-07.mp3" length="17313631" type="audio/mpeg" />
+      <guid isPermaLink="false">daily-news-podcast-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 04:15:56 +0000</pubDate>
+      <itunes:duration>00:18:02</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
