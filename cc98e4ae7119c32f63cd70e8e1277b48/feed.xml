@@ -6,7 +6,7 @@
     <atom:link href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天早上根据《泰晤士报》中文晨报生成的普通话新闻播客，仅供个人收听。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:15:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:08:08 +0000</lastBuildDate>
     <itunes:author>Jeremy Woo</itunes:author>
     <itunes:owner><itunes:name>Jeremy Woo</itunes:name></itunes:owner>
     <itunes:image href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/cover.jpg"/>
@@ -17,13 +17,13 @@
     <googleplay:block>yes</googleplay:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>2026年12月7日 泰晤士报要闻</title>
-      <description>英格兰走廊护理、英欧合作法案与BBC牌照费；乌克兰和以色列、亚洲供应链与南海，以及延长美股交易时段。依据DHSC/NHS England、英国议会、AP、Reuters、FT、The Times、CNA、RTHK、ABS-CBN/GMA、ONS和美联储资料整理。原生正常普通话播报，AI合成语音。</description>
-      <itunes:summary>英格兰走廊护理、英欧合作法案与BBC牌照费；乌克兰和以色列、亚洲供应链与南海，以及延长美股交易时段。依据DHSC/NHS England、英国议会、AP、Reuters、FT、The Times、CNA、RTHK、ABS-CBN/GMA、ONS和美联储资料整理。原生正常普通话播报，AI合成语音。</itunes:summary>
-      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-07.mp3" length="17313631" type="audio/mpeg" />
-      <guid isPermaLink="false">daily-news-podcast-2026-12-07</guid>
-      <pubDate>Mon, 07 Dec 2026 04:15:56 +0000</pubDate>
-      <itunes:duration>00:18:02</itunes:duration>
+      <title>2026年12月8日 泰晤士报要闻</title>
+      <description>英欧伙伴关系法案二读、英格兰走廊诊疗与社交媒体年龄限制；乌克兰和联合国援助、中国外贸、台湾晶片出口审查及日本经济。依据英国议会、GOV.UK、Reuters、AP、联合国、UCL、台湾中央社、The Times与FT公开报道线索整理。原生正常普通话播报，AI合成语音。</description>
+      <itunes:summary>英欧伙伴关系法案二读、英格兰走廊诊疗与社交媒体年龄限制；乌克兰和联合国援助、中国外贸、台湾晶片出口审查及日本经济。依据英国议会、GOV.UK、Reuters、AP、联合国、UCL、台湾中央社、The Times与FT公开报道线索整理。原生正常普通话播报，AI合成语音。</itunes:summary>
+      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-08.mp3" length="17367548" type="audio/mpeg" />
+      <guid isPermaLink="false">daily-news-podcast-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 04:08:08 +0000</pubDate>
+      <itunes:duration>00:18:05</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
