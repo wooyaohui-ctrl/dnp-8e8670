@@ -6,7 +6,7 @@
     <atom:link href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天早上根据《泰晤士报》中文晨报生成的普通话新闻播客，仅供个人收听。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 04:13:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:07:37 +0000</lastBuildDate>
     <itunes:author>Jeremy Woo</itunes:author>
     <itunes:owner><itunes:name>Jeremy Woo</itunes:name></itunes:owner>
     <itunes:image href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/cover.jpg"/>
@@ -17,13 +17,13 @@
     <googleplay:block>yes</googleplay:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>2026年12月13日 泰晤士报要闻</title>
-      <description>迈阿密峰会前外交与乌克兰假期停火，英国社区服务、经济、NHS数字化和永居规则，以及中国经济、台湾芯片和加印贸易。依据Reuters、AP、ONS、NAO、英国内政部与政府、中国外交部、TSMC、台湾中央社、加拿大政府，以及FT和Sunday Times公开网页报道整理；本期为独立公开来源综合。原生正常普通话播报，AI合成语音。</description>
-      <itunes:summary>迈阿密峰会前外交与乌克兰假期停火，英国社区服务、经济、NHS数字化和永居规则，以及中国经济、台湾芯片和加印贸易。依据Reuters、AP、ONS、NAO、英国内政部与政府、中国外交部、TSMC、台湾中央社、加拿大政府，以及FT和Sunday Times公开网页报道整理；本期为独立公开来源综合。原生正常普通话播报，AI合成语音。</itunes:summary>
-      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-13.mp3" length="17468277" type="audio/mpeg" />
-      <guid isPermaLink="false">daily-news-podcast-2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 04:13:51 +0000</pubDate>
-      <itunes:duration>00:18:12</itunes:duration>
+      <title>2026年12月14日 泰晤士报要闻</title>
+      <description>英国永居首批正式改动、迈阿密峰会与人工智能合作、乌克兰和中东、BBC筹资与PIP复核、英格兰冬季医疗，以及日本企业调查。依据Home Office HC 791、英国首相府、Reuters、AP、中国外交部、欧洲理事会、FT公开网页导语、The Times十二月十四日电子版、UKHSA及日本银行资料整理。原生正常普通话播报，AI合成语音。</description>
+      <itunes:summary>英国永居首批正式改动、迈阿密峰会与人工智能合作、乌克兰和中东、BBC筹资与PIP复核、英格兰冬季医疗，以及日本企业调查。依据Home Office HC 791、英国首相府、Reuters、AP、中国外交部、欧洲理事会、FT公开网页导语、The Times十二月十四日电子版、UKHSA及日本银行资料整理。原生正常普通话播报，AI合成语音。</itunes:summary>
+      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-14.mp3" length="13077198" type="audio/mpeg" />
+      <guid isPermaLink="false">daily-news-podcast-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 04:07:37 +0000</pubDate>
+      <itunes:duration>00:13:37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
