@@ -6,7 +6,7 @@
     <atom:link href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天早上根据《泰晤士报》中文晨报生成的普通话新闻播客，仅供个人收听。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:07:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:17:41 +0000</lastBuildDate>
     <itunes:author>Jeremy Woo</itunes:author>
     <itunes:owner><itunes:name>Jeremy Woo</itunes:name></itunes:owner>
     <itunes:image href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/cover.jpg"/>
@@ -17,13 +17,13 @@
     <googleplay:block>yes</googleplay:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>2026年12月14日 泰晤士报要闻</title>
-      <description>英国永居首批正式改动、迈阿密峰会与人工智能合作、乌克兰和中东、BBC筹资与PIP复核、英格兰冬季医疗，以及日本企业调查。依据Home Office HC 791、英国首相府、Reuters、AP、中国外交部、欧洲理事会、FT公开网页导语、The Times十二月十四日电子版、UKHSA及日本银行资料整理。原生正常普通话播报，AI合成语音。</description>
-      <itunes:summary>英国永居首批正式改动、迈阿密峰会与人工智能合作、乌克兰和中东、BBC筹资与PIP复核、英格兰冬季医疗，以及日本企业调查。依据Home Office HC 791、英国首相府、Reuters、AP、中国外交部、欧洲理事会、FT公开网页导语、The Times十二月十四日电子版、UKHSA及日本银行资料整理。原生正常普通话播报，AI合成语音。</itunes:summary>
-      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-14.mp3" length="13077198" type="audio/mpeg" />
-      <guid isPermaLink="false">daily-news-podcast-2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 04:07:37 +0000</pubDate>
-      <itunes:duration>00:13:37</itunes:duration>
+      <title>2026年12月15日 泰晤士报要闻</title>
+      <description>英格兰成人社会照护中期报告、迈阿密G20与英中会晤、中国经济数据和灾后安置、加沙救援，以及英欧电力市场和数据中心投资。依据相关官方资料、通讯社、The Times及FT网站公开报道整理。原生正常普通话播报，AI合成语音。</description>
+      <itunes:summary>英格兰成人社会照护中期报告、迈阿密G20与英中会晤、中国经济数据和灾后安置、加沙救援，以及英欧电力市场和数据中心投资。依据相关官方资料、通讯社、The Times及FT网站公开报道整理。原生正常普通话播报，AI合成语音。</itunes:summary>
+      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-15.mp3" length="22664763" type="audio/mpeg" />
+      <guid isPermaLink="false">daily-news-podcast-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 04:17:41 +0000</pubDate>
+      <itunes:duration>00:23:37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
