@@ -6,7 +6,7 @@
     <atom:link href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天早上根据《泰晤士报》中文晨报生成的普通话新闻播客，仅供个人收听。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:05:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:13:18 +0000</lastBuildDate>
     <itunes:author>Jeremy Woo</itunes:author>
     <itunes:owner><itunes:name>Jeremy Woo</itunes:name></itunes:owner>
     <itunes:image href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/cover.jpg"/>
@@ -17,13 +17,13 @@
     <googleplay:block>yes</googleplay:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>2026年12月16日 泰晤士报要闻</title>
-      <description>英国BBC筹资白皮书前讨论、汽车金融赔偿、就业与护理准则，迈阿密峰会和俄乌换俘、加沙冬季援助，以及亚洲科技、伦敦出行和莎士比亚档案。依据相关官方资料、通讯社、The Times及FT报道整理。原生正常普通话播报，AI合成语音。</description>
-      <itunes:summary>英国BBC筹资白皮书前讨论、汽车金融赔偿、就业与护理准则，迈阿密峰会和俄乌换俘、加沙冬季援助，以及亚洲科技、伦敦出行和莎士比亚档案。依据相关官方资料、通讯社、The Times及FT报道整理。原生正常普通话播报，AI合成语音。</itunes:summary>
-      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-16.mp3" length="14615705" type="audio/mpeg" />
-      <guid isPermaLink="false">daily-news-podcast-2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 04:05:02 +0000</pubDate>
-      <itunes:duration>00:15:13</itunes:duration>
+      <title>2026年12月17日 泰晤士报要闻</title>
+      <description>英国媒体牌照白皮书、通胀与利率、基层医疗与薪级改革，俄乌换俘、亚洲贸易合作及人工智能融资。依据英国官方与医疗劳资资料、The Times、FT、Reuters、AP及台湾中央社等公开报道交叉整理。原生正常普通话播报，AI合成语音。</description>
+      <itunes:summary>英国媒体牌照白皮书、通胀与利率、基层医疗与薪级改革，俄乌换俘、亚洲贸易合作及人工智能融资。依据英国官方与医疗劳资资料、The Times、FT、Reuters、AP及台湾中央社等公开报道交叉整理。原生正常普通话播报，AI合成语音。</itunes:summary>
+      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-17.mp3" length="15518915" type="audio/mpeg" />
+      <guid isPermaLink="false">daily-news-podcast-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 04:13:18 +0000</pubDate>
+      <itunes:duration>00:16:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
