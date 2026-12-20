@@ -6,7 +6,7 @@
     <atom:link href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天早上根据《泰晤士报》中文晨报生成的普通话新闻播客，仅供个人收听。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:11:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:10:14 +0000</lastBuildDate>
     <itunes:author>Jeremy Woo</itunes:author>
     <itunes:owner><itunes:name>Jeremy Woo</itunes:name></itunes:owner>
     <itunes:image href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/cover.jpg"/>
@@ -17,13 +17,13 @@
     <googleplay:block>yes</googleplay:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>2026年12月19日 泰晤士报要闻</title>
-      <description>英国上议院改革、电网并网暂停、圣诞前消费和医院出院照护，查戈斯谈判、黑海停火安排、加沙援助，以及美中台湾表述争议、日本利率和中国消费。依据相关官方资料、The Times、FT、Reuters、台湾中央社等报道整理。原生正常普通话播报，AI合成语音。</description>
-      <itunes:summary>英国上议院改革、电网并网暂停、圣诞前消费和医院出院照护，查戈斯谈判、黑海停火安排、加沙援助，以及美中台湾表述争议、日本利率和中国消费。依据相关官方资料、The Times、FT、Reuters、台湾中央社等报道整理。原生正常普通话播报，AI合成语音。</itunes:summary>
-      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-19.mp3" length="16932453" type="audio/mpeg" />
-      <guid isPermaLink="false">daily-news-podcast-2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 04:11:16 +0000</pubDate>
-      <itunes:duration>00:17:38</itunes:duration>
+      <title>2026年12月20日 泰晤士报要闻</title>
+      <description>BBC国际广播融资、英国专科培训诉讼、黑海与中东、台湾科技出口管制、香港与日本，及电影发行。依据The Sunday Times、GOV.UK、BAPIO、FT、Reuters、AP、台湾中央社及香港特区政府资料整理。原生正常普通话播报，AI合成语音。</description>
+      <itunes:summary>BBC国际广播融资、英国专科培训诉讼、黑海与中东、台湾科技出口管制、香港与日本，及电影发行。依据The Sunday Times、GOV.UK、BAPIO、FT、Reuters、AP、台湾中央社及香港特区政府资料整理。原生正常普通话播报，AI合成语音。</itunes:summary>
+      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-20.mp3" length="15747539" type="audio/mpeg" />
+      <guid isPermaLink="false">daily-news-podcast-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 04:10:14 +0000</pubDate>
+      <itunes:duration>00:16:24</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
