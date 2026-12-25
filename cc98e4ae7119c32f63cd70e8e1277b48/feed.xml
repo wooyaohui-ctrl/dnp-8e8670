@@ -6,7 +6,7 @@
     <atom:link href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天早上根据《泰晤士报》中文晨报生成的普通话新闻播客，仅供个人收听。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:03:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:29:57 +0000</lastBuildDate>
     <itunes:author>Jeremy Woo</itunes:author>
     <itunes:owner><itunes:name>Jeremy Woo</itunes:name></itunes:owner>
     <itunes:image href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/cover.jpg"/>
@@ -17,13 +17,13 @@
     <googleplay:block>yes</googleplay:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>2026年12月24日 泰晤士报要闻</title>
-      <description>英国青年福利、公共服务和北爱尔兰预算，中美贸易休战延长、乌克兰圣诞停火及香港外交争议，并关注美国物价、亚洲产业和电影文化。依据The Times当日阅读笔记、政府与国际机构资料、Reuters、AP及FT公开导语交叉整理；为精选报道，非全刊覆盖。Sound合成普通话语音，无音乐。已完成音频技术校验；听感核验因环境限制未能进行。</description>
-      <itunes:summary>英国青年福利、公共服务和北爱尔兰预算，中美贸易休战延长、乌克兰圣诞停火及香港外交争议，并关注美国物价、亚洲产业和电影文化。依据The Times当日阅读笔记、政府与国际机构资料、Reuters、AP及FT公开导语交叉整理；为精选报道，非全刊覆盖。Sound合成普通话语音，无音乐。已完成音频技术校验；听感核验因环境限制未能进行。</itunes:summary>
-      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-24.mp3" length="23268250" type="audio/mpeg" />
-      <guid isPermaLink="false">daily-news-podcast-2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 07:03:09 +0000</pubDate>
-      <itunes:duration>00:27:35</itunes:duration>
+      <title>2026年12月25日 泰晤士报要闻</title>
+      <description>圣诞日英国住房、冬季医疗与AI医疗安全，俄乌停火、中美芯片政策，香港、日本和东南亚动态及企业交易。综合GOV.UK、NHS、大学研究通报、Reuters、AP、AFP、Guardian、CNA及亚洲媒体；FT仅采公开线索。今日Times无印刷版。Sound普通话合成，无音乐；听感核验不可用，采用技术校验。</description>
+      <itunes:summary>圣诞日英国住房、冬季医疗与AI医疗安全，俄乌停火、中美芯片政策，香港、日本和东南亚动态及企业交易。综合GOV.UK、NHS、大学研究通报、Reuters、AP、AFP、Guardian、CNA及亚洲媒体；FT仅采公开线索。今日Times无印刷版。Sound普通话合成，无音乐；听感核验不可用，采用技术校验。</itunes:summary>
+      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-25.mp3" length="21672634" type="audio/mpeg" />
+      <guid isPermaLink="false">daily-news-podcast-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 04:29:57 +0000</pubDate>
+      <itunes:duration>00:26:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
