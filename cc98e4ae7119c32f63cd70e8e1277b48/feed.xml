@@ -6,7 +6,7 @@
     <atom:link href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每天早上根据《泰晤士报》中文晨报生成的普通话新闻播客，仅供个人收听。</description>
     <language>en-GB</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:23:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:26:32 +0000</lastBuildDate>
     <itunes:author>Jeremy Woo</itunes:author>
     <itunes:owner><itunes:name>Jeremy Woo</itunes:name></itunes:owner>
     <itunes:image href="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/cover.jpg"/>
@@ -17,13 +17,13 @@
     <googleplay:block>yes</googleplay:block>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>28 December 2026 | Morning News Briefing</title>
-      <description>British household incomes, public service pay, housing and winter healthcare; immigration changes; Ukraine and the Middle East; China’s AI legislation, technology trade, cyber security and Asian politics. Original reporting synthesis attributed to Reuters, UK public bodies, The Times, The Guardian, public FT coverage and Asian sources.</description>
-      <itunes:summary>British household incomes, public service pay, housing and winter healthcare; immigration changes; Ukraine and the Middle East; China’s AI legislation, technology trade, cyber security and Asian politics. Original reporting synthesis attributed to Reuters, UK public bodies, The Times, The Guardian, public FT coverage and Asian sources.</itunes:summary>
-      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-28-en.mp3" length="21157385" type="audio/mpeg" />
-      <guid isPermaLink="false">daily-news-podcast-2026-12-28-en-v1</guid>
-      <pubDate>Mon, 28 Dec 2026 08:23:49 +0000</pubDate>
-      <itunes:duration>00:27:42</itunes:duration>
+      <title>29 December 2026 | Morning News Briefing</title>
+      <description>Britain’s welfare employment programme, public sector pay, housing, immigration and NHS care; US war powers, Ukraine and Middle East diplomacy; Asian technology, trade and employment. Sources include The Times, The Guardian, FT public coverage, DWP, HM Treasury, ONS, Ofgem, HMRC, NHS Employers, Reuters, AP, CNA, Hong Kong government and the Bank of Japan.</description>
+      <itunes:summary>Britain’s welfare employment programme, public sector pay, housing, immigration and NHS care; US war powers, Ukraine and Middle East diplomacy; Asian technology, trade and employment. Sources include The Times, The Guardian, FT public coverage, DWP, HM Treasury, ONS, Ofgem, HMRC, NHS Employers, Reuters, AP, CNA, Hong Kong government and the Bank of Japan.</itunes:summary>
+      <enclosure url="https://wooyaohui-ctrl.github.io/dnp-8e8670/cc98e4ae7119c32f63cd70e8e1277b48/ep/2026-12-29.mp3" length="20875865" type="audio/mpeg" />
+      <guid isPermaLink="false">daily-news-podcast-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 04:26:32 +0000</pubDate>
+      <itunes:duration>00:27:19</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
